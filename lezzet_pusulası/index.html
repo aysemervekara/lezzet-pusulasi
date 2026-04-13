@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Lezzet Pusulası</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fas fa-compass"></i> Lezzet Pusulası</a>
+        <div class="nav-actions">
+            <button class="btn-partner" onclick="location.href='admin.html'">Restoranı Ol</button>
+            <button class="btn-login" id="loginBtn">Giriş Yap</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="kitchens">
+            <div class="kitchen-list">
+                <div class="kitchen-card active" onclick="filterByCategory('all', this)">
+                    <div class="icon-circle"><i class="fas fa-utensils"></i></div><span>Tümü</span>
+                </div>
+                <div class="kitchen-card" onclick="filterByCategory('Burger', this)">
+                    <div class="icon-circle"><i class="fas fa-hamburger"></i></div><span>Burger</span>
+                </div>
+            </div>
+        </section>
+        <section class="restaurant-grid" id="restaurantGrid"></section>
+    </main>
+
+    <div id="loginModal" class="modal-overlay">
+        <div class="modal-box">
+            <h2>Giriş Yap</h2><br>
+            <form id="loginForm" class="styled-form">
+                <input type="email" id="userEmail" placeholder="E-posta" required>
+                <input type="password" id="userPass" placeholder="Şifre" required>
+                <button type="submit" class="btn-login">Giriş Yap</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
